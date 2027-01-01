@@ -29,7 +29,7 @@
     "jest": "30.5.2",
     "prettier": "3.10.3",
     "puppeteer": "26.3.0",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "vendor-copy": "3.0.1"
   },
   "vendorCopy": [
